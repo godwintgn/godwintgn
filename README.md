@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Godwin T — Power System Protection Engineer" width="100%" />
+  <img src="assets/header.svg" alt="Godwin T — Power System Protection Engineer. “Trip the fault, never the dream.” A sine wave and rotating phasor show the same instantaneous voltage." width="100%" />
 </p>
 
 <p align="center">
@@ -69,7 +69,3 @@ Relays by day, repos by night. I protect power systems for a living and build, b
     <img src="assets/building.svg" width="100%" alt="Currently building: The Protection Engineer, under active development. Visit theprotectionengineer.com" />
   </a>
 </p>
-
-<div align="center">
-  <img src="assets/footer.svg" width="720" alt="Trip the fault, never the dream. Godwin T" />
-</div>
