@@ -38,7 +38,6 @@ Relays by day, repos by night. I protect power systems for a living and build, b
 [![Relay-IDMT-Calculator](https://img.shields.io/badge/Relay--IDMT--Calculator-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/Relay-IDMT-Calculator)
 [![OpenCCTV-RTSP-Recorder](https://img.shields.io/badge/OpenCCTV--RTSP--Recorder-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/OpenCCTV-RTSP-Recorder)
 [![DockerUpBot](https://img.shields.io/badge/DockerUpBot-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/DockerUpBot)
-[![YouPI-PG](https://img.shields.io/badge/YouPI--PG-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/YouPI-PG)
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
