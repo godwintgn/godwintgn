@@ -69,3 +69,14 @@ Relays by day, repos by night. I protect power systems for a living and build, b
     <img src="assets/building.svg" width="100%" alt="Currently building: The Protection Engineer, under active development. Visit theprotectionengineer.com" />
   </a>
 </p>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 06 / GitHub contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/godwintgn/godwintgn/refs/heads/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/godwintgn/godwintgn/refs/heads/output/github-snake.svg" width="100%" alt="Animated snake moving through Godwin's GitHub contribution calendar" />
+  </picture>
+</p>
