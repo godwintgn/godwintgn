@@ -31,7 +31,21 @@ Relays by day, repos by night. I protect power systems for a living and build, b
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-## 03 / Featured projects
+## 03 / Power System Protection Tools
+
+| Vendor | Tools |
+| --- | --- |
+| OMICRON | Test Universe, Primary Test Manager (PTM), CT Analyzer |
+| Megger | PowerDB, TRAX |
+| GE Vernova | MiCOM S1 Agile, EnerVista UR Setup (Universal Relay) |
+| ABB / Hitachi Energy | PCM600 |
+| Siemens | DIGSI 4, DIGSI 5, SIGRA, IEC 61850 Browser |
+| SEL | acSELerator QuickSet (SEL-5030) |
+| Maschinenfabrik Reinhausen (MR) | MR-Suite with TAPCON-trol for tap changer voltage regulation |
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 04 / Featured projects
 
 [![Relay-IDMT-Calculator](https://img.shields.io/badge/Relay--IDMT--Calculator-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/Relay-IDMT-Calculator)
 [![OpenCCTV-RTSP-Recorder](https://img.shields.io/badge/OpenCCTV--RTSP--Recorder-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/OpenCCTV-RTSP-Recorder)
@@ -39,7 +53,7 @@ Relays by day, repos by night. I protect power systems for a living and build, b
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-## 04 / Currently building
+## 05 / Currently building
 
 <p align="center">
   <a href="https://theprotectionengineer.com/">
