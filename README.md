@@ -10,10 +10,10 @@
 
 ## 01 / About me
 
-I'm an electrical engineer working in power system protection. Outside work, I enjoy building practical software, experimenting with Linux, automating everyday tasks and exploring self-hosted infrastructure.
+Relays by day, repos by night. I protect power systems for a living and build, break and fix Linux boxes for fun.
 
 <p align="center">
-  <img src="assets/whoami.svg" alt="whoami: Power System Protection · Technology & Open Source · Linux, Homelab, Automation · Learn, Build, Improve" />
+  <img src="assets/whoami.svg" alt="Fastfetch profile for Godwin Thankathurai, Power System Protection Engineer, with an ASCII overhead-line tower with one crossarm and three phase drops labeled R, Y, and B. The simulated SEL-421 terminal edits the ANSI 21 Zone 1 phase and ground resistance and reactance settings." />
 </p>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
