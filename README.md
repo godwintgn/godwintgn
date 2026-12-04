@@ -51,5 +51,5 @@ I'm an electrical engineer working in power system protection. Outside work, I e
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="By day I protect the grid. By night I build what I imagine." />
+  <img src="assets/footer.svg" width="100%" alt="Trip the fault, never the dream. Godwin T" />
 </p>
