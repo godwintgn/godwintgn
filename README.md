@@ -20,16 +20,14 @@ Relays by day, repos by night. I protect power systems for a living and build, b
 
 ## 02 / Technologies I explore
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-0087A8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-B59B00?style=flat-square&logo=javascript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-39733B?style=flat-square&logo=gnubash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-65501B?style=flat-square&logo=linux&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-E87519?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-317433?style=flat-square&logo=ffmpeg&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-E87519?style=flat-square&logo=cloudflare&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-39733B?style=flat-square&logo=gnubash&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-334155?style=flat-square)
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
