@@ -16,7 +16,7 @@ I'm an electrical engineer working in power system protection. Outside work, I e
   <img src="assets/whoami.svg" alt="whoami: Power System Protection · Technology & Open Source · Linux, Homelab, Automation · Learn, Build, Improve" />
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 02 / Technologies I explore
 
@@ -31,7 +31,7 @@ I'm an electrical engineer working in power system protection. Outside work, I e
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-317433?style=flat-square&logo=ffmpeg&logoColor=white)
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 03 / Featured projects
 
@@ -40,7 +40,7 @@ I'm an electrical engineer working in power system protection. Outside work, I e
 [![DockerUpBot](https://img.shields.io/badge/DockerUpBot-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/DockerUpBot)
 [![YouPI-PG](https://img.shields.io/badge/YouPI--PG-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/godwintgn/YouPI-PG)
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 04 / Currently building
 
@@ -50,6 +50,6 @@ I'm an electrical engineer working in power system protection. Outside work, I e
   </a>
 </p>
 
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Trip the fault, never the dream. Godwin T" />
-</p>
+<div align="center">
+  <img src="assets/footer.svg" width="720" alt="Trip the fault, never the dream. Godwin T" />
+</div>
