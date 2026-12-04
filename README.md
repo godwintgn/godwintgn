@@ -44,12 +44,12 @@ I'm an electrical engineer working in power system protection. Outside work, I e
 
 ## 04 / Currently building
 
-### [The Protection Engineer](https://theprotectionengineer.com/)
+<p align="center">
+  <a href="https://theprotectionengineer.com/">
+    <img src="assets/building.svg" width="100%" alt="Currently building: The Protection Engineer, under active development. Visit theprotectionengineer.com" />
+  </a>
+</p>
 
-![Status](https://img.shields.io/badge/Status-Under_active_development-0891b2?style=flat-square)
-
-[Explore theprotectionengineer.com →](https://theprotectionengineer.com/)
-
----
-
-<p align="center"><em>Engineering is my profession. Technology is my playground.</em></p>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="By day I protect the grid. By night I build what I imagine." />
+</p>
